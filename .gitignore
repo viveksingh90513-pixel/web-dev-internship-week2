@@ -1,0 +1,7 @@
+~$*.docx
+~$*.doc
+*.tmp
+.DS_Store
+Thumbs.db
+Week1_HTML_Portfolio_Report.docx
+screenshots/portfolio-browser-screenshot.png
